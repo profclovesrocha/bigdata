@@ -35,6 +35,7 @@ The coordination and administration of Uninassau Olinda have decided that the se
 3. Thiago, Anderson, Erick, Ícaro.
 4. João V. Azevedo, Vinicius, Gabriel Leal, Paulo Gabriel Moraes e Edilson Pereira.
 5. Pedro Gabriel, Odenir Neto, Diego Henrique
+6. Gabriel Borges, Guilherme Péricles, Larissa Vitória, Renan de Souza, Thomáz Monteiro, Pedro Henrique Ferreira 
 
 # Persona Exemplo
 <img width="2752" height="1536" alt="Gemini_Generated_Image_krhpa5krhpa5krhp" src="https://github.com/user-attachments/assets/af29819e-5e52-47de-97c8-d943a9666bb2" />
